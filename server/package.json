@@ -1,0 +1,23 @@
+{
+  "name": "task-tracker-api",
+  "version": "1.0.0",
+  "description": "REST API for Task Tracker Application - MERN Stack",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": ["task-tracker", "mern", "rest-api"],
+  "author": "Prince",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-validator": "^7.2.1",
+    "mongoose": "^8.9.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9"
+  }
+}
